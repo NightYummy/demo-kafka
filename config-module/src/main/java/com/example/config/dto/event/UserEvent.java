@@ -23,7 +23,7 @@ public class UserEvent {
     public enum EventType {
 
         REGISTRATION,
-        DELETION;
+        DELETION
 
     }
 

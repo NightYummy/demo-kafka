@@ -17,7 +17,7 @@ public class UserResponse {
     private Integer age;
     private String email;
     private LocalDateTime registeredAt;
-    private LocalDateTime updatedAt;;
+    private LocalDateTime updatedAt;
 
 
 }
