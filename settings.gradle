@@ -1,0 +1,6 @@
+rootProject.name = 'user-registration-service'
+
+include 'config-module'
+include 'app-module'
+include 'user-module'
+include 'notification-module'

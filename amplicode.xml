@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AmplicodePersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="user-registration-service.app-module.main" name="Default">
+        <packages>
+          <package value="com.example.app" />
+        </packages>
+      </persistence-unit>
+      <persistence-unit moduleName="user-registration-service.user-module.main" name="Default" />
+    </persistence-units>
+  </component>
+</project>
